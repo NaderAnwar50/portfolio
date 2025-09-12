@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NaderAnwar</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;400;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <div class="about-me-wrapper">
+      <section class="aboutMe expanded">
+        <div class="name">
+          <p>Hello,<br />I'M <span class="highlight">Nader Anwar</span></p>
+        </div>
+
+        <div class="info">
+          <p>&#x1F4CD; Based In Cairo, Egypt</p>
+          <p>&#x1F709; 23, Years Old</p>
+          <p>&lt; &gt; Full Stack Developer</p>
+          <p><i class="fa-regular fa-calendar"></i> 2+ Years Of Experince</p>
+        </div>
+
+        <div class="description">
+          <p>
+            I'm Nader Anwar, a computer science student exploring the world of
+            web development. Right now, I'm focused on strengthening my skills
+            in HTML, CSS, and JavaScript while also experimenting with backend
+            tools and frameworks. I aim to build projects that are not only
+            functional but also reflect my growth as a future full-stack
+            developer.
+          </p>
+        </div>
+
+        <div class="quick-links">
+          <a href="https://github.com/NaderAnwar50" target="_blank">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="https://linkedin.com/in/NaderAnwar50" target="_blank">
+            <i class="fab fa-linkedin"></i>
+          </a>
+          <a href="mailto:naderanwar50@gmail.com">
+            <i class="fas fa-envelope"></i>
+          </a>
+        </div>
+
+        <div class="collapsed"><img src="img/avatar2.jpeg" /></div>
+      </section>
+    </div>
+
+    <main>
+      <header>
+        <nav>
+          <ul>
+            <a href="#Education">Education</a>
+            <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contacts</a>
+          </ul>
+        </nav>
+      </header>
+      <section id="Education">
+        <h2>Education</h2>
+        <ol>
+          <li>
+            <h3>The British University</h3>
+          </li>
+
+          <h4>
+            Student In The British University In Egypt, Majored In Software
+            Engineering.
+          </h4>
+          <li>
+            <h3>The Complete Full Stack Web Development Bootcamp</h3>
+          </li>
+          <h4>
+            Udemy Course, Completed The Full Stack Development Bootcamp Course
+            With a Certification.
+          </h4>
+        </ol>
+      </section>
+      <section id="projects">
+        <h2>Projects</h2>
+
+        <div class="projects-grid">
+          <!-- Project Card 1 -->
+          <div class="project-card">
+            <a
+              href="https://naderanwar50.github.io/weather-web/"
+              target="_blank"
+              class="Weather-App"
+            >
+              <img src="/img/weather-web-sc.png" alt="Weather App." />
+              <p>Weather App.</p>
+            </a>
+          </div>
+          <!-- Project Card 2 -->
+          <div class="project-card">
+            <a
+              href="https://naderanwar50.github.io/calculator/"
+              target="_blank"
+              class="project-card"
+            >
+              <img src="img/calc-app-sc.png" alt="Calculator App" />
+              <p>Calculator App.</p>
+            </a>
+          </div>
+
+          <!-- Project Card 3 -->
+          <div class="project-card">
+            <a
+              href="https://naderanwar50.github.io/Drum-Kit-using-js/"
+              target="_blank"
+              class="project-card"
+            >
+              <img src="img/drum-kit-sc.png" alt="Drum Kit." />
+              <p>Drum Kit.</p>
+            </a>
+          </div>
+
+          <!-- Project Card 4 -->
+          <div class="project-card">
+            <a
+              href="https://naderanwar50.github.io/dice-game/"
+              target="_blank"
+              class="project-card"
+            >
+              <img src="img/dice-sc.png" alt="Dice Game." />
+              <p>Random Dice Game.</p>
+            </a>
+          </div>
+
+          <!-- Project Card 5 -->
+        </div>
+      </section>
+      <section id="skills">
+        <!-- https://devicon.dev/?utm_source=chatgpt.com -->
+        <h2>Skills</h2>
+        <div class="skills-icons">
+          <i class="devicon-html5-plain colored"></i>
+          <i class="devicon-css3-plain-wordmark"></i>
+          <i class="devicon-javascript-plain colored"></i>
+          <i class="devicon-react-original-wordmark colored"></i>
+        </div>
+      </section>
+      <section id="contact">
+        <h2>Contact Me</h2>
+        <div class="contact-wrapper">
+          <div class="contact-info">
+            <input class="name-field" type="text" placeholder="Name" />
+            <input class="email-field" type="email" placeholder="Email" />
+            <input class="about-field" type="text" placeholder="About" />
+            <button class="send_btn">Send</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
