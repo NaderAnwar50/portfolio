@@ -42,7 +42,7 @@ h4 {
   height: 70%;
   display: grid;
   cursor: pointer;
-  transition: all 0.3s ease;
+  transition: all 0.3s smooth;
 }
 .aboutMe.expanded {
   padding: 20px;
