@@ -44,9 +44,61 @@ h4 {
   cursor: pointer;
   transition: all 0.3s smooth;
 }
+
+.about-me-wrapper:hover {
+  box-shadow: 0 6px 20px #00d8ff;
+}
+
 .aboutMe.expanded {
   padding: 20px;
 }
+
+.about-me-wrapper.animate-tilt {
+  animation: tilt 7s ease-in-out infinite;
+  animation-delay: 4s;
+}
+.about-me-wrapper.animate-bounce {
+  animation: bounce 2s ease-in-out infinite;
+  animation-delay: 4s;
+}
+
+@keyframes tilt {
+  0% {
+    transform: rotate(0deg);
+  }
+  10% {
+    transform: rotate(3deg);
+  }
+  20% {
+    transform: rotate(-3deg);
+  }
+  30% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(0deg);
+  }
+}
+@keyframes bounce {
+  0%,
+  100% {
+    transform: translate(-50%, -50%);
+  }
+  20% {
+    transform: translate(-50%, -60%);
+  }
+  40% {
+    transform: translate(-50%, -50%);
+  }
+  60% {
+    transform: translate(-50%, -60%);
+  }
+  80% {
+    transform: translate(-50%, -50%);
+  }
+}
+
 .aboutMe .name {
   text-align: center;
   font-size: 28px;
@@ -163,6 +215,21 @@ nav ul a:hover {
   font-size: 1.3rem;
 }
 
+#Education.slide-up {
+  animation: slideUp 0.8s ease-out forwards;
+}
+
+@keyframes slideUp {
+  0% {
+    opacity: 0;
+    transform: translateY(70px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
 /* Projects */
 .projects-grid {
   display: grid;
@@ -174,8 +241,17 @@ nav ul a:hover {
   background: #2a2a2a;
   border-radius: 10px;
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
-  transition: 0.3s;
+
+  opacity: 0;
+  translate: -50%;
+  transition: 600ms ease;
 }
+
+.project-card.animate-projects {
+  opacity: 1;
+  translate: 0;
+}
+
 .project-card:hover {
   transform: translateY(-8px) scale(1.02);
   box-shadow: 0 10px 24px rgba(0, 0, 0, 0.7);
@@ -195,7 +271,28 @@ nav ul a:hover {
   text-align: center;
   font-size: 4rem;
   gap: 20px;
+
+  transition: 600ms ease;
 }
+
+.skills-icons.pop {
+  animation: pop 0.6s ease forwards;
+}
+
+@keyframes pop {
+  0% {
+    transform: scale(0);
+    opacity: 0;
+  }
+  80% {
+    transform: scale(1.1);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
 .skills-icons i {
   margin: 0 10px;
   transition: 0.3s;
@@ -211,6 +308,23 @@ nav ul a:hover {
   justify-content: center;
   margin: 20px 0 80px;
 }
+
+.contact-wrapper.slide-in-left {
+  animation: slideInLeft 0.8s ease forwards;
+}
+
+@keyframes slideInLeft {
+  0% {
+    transform: translateX(-300px);
+    opacity: 1;
+  }
+
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
 .contact-info {
   width: 100%;
   max-width: 500px;
@@ -271,6 +385,30 @@ nav ul a:hover {
     transform: none;
   }
 
+  .about-me-wrapper.collapsed.animate-bounce {
+    animation: bounceResponsive 2s ease-in-out infinite;
+    animation-delay: 4s;
+  }
+
+  @keyframes bounceResponsive {
+    0%,
+    100% {
+      transform: none;
+    }
+    20% {
+      transform: translateY(-20px);
+    }
+    40% {
+      transform: none;
+    }
+    60% {
+      transform: translateY(-10px);
+    }
+    80% {
+      transform: none;
+    }
+  }
+
   main {
     position: static;
     width: min(1000px, 92%);
@@ -323,8 +461,13 @@ nav ul a:hover {
     position: static;
     width: 150px;
     height: 150px;
-    margin: 12px auto;
+    margin: 40px auto 12px;
     transform: none;
+  }
+
+  .about-me-wrapper.collapsed.animate-bounce {
+    animation: bounceResponsive 2s ease-in-out infinite;
+    animation-delay: 4s;
   }
   main {
     position: static;
@@ -364,6 +507,11 @@ nav ul a:hover {
 }
 
 @media (max-width: 599.98px) {
+  .about-me-wrapper.collapsed.animate-bounce {
+    animation: bounceResponsive 2s ease-in-out infinite;
+    animation-delay: 4s;
+  }
+
   .name {
     font-size: 18px;
   }
